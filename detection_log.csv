@@ -1,0 +1,96 @@
+Date,Time,Class,Confidence,Image_Path,Source
+2026-12-19,20:35:13,Fire,0.773,detected_images\alert_20261219_203513_964811.jpg,Previous Detection
+2026-12-19,20:35:13,Smoke,0.511,detected_images\alert_20261219_203513_964811.jpg,Previous Detection
+2026-12-19,20:35:13,Fire,0.492,detected_images\alert_20261219_203513_964811.jpg,Previous Detection
+2026-12-19,20:35:13,Smoke,0.483,detected_images\alert_20261219_203513_964811.jpg,Previous Detection
+2026-12-19,20:35:13,Fire,0.471,detected_images\alert_20261219_203513_964811.jpg,Previous Detection
+2026-12-19,20:35:13,Fire,0.461,detected_images\alert_20261219_203513_964811.jpg,Previous Detection
+2026-12-19,20:35:13,Fire,0.415,detected_images\alert_20261219_203513_964811.jpg,Previous Detection
+2026-12-19,20:35:47,Fire,0.773,detected_images\alert_20261219_203547_188936.jpg,Previous Detection
+2026-12-19,20:35:53,Fire,0.773,detected_images\alert_20261219_203553_074587.jpg,Previous Detection
+2026-12-19,20:35:53,Smoke,0.511,detected_images\alert_20261219_203553_074587.jpg,Previous Detection
+2026-12-19,20:35:53,Fire,0.492,detected_images\alert_20261219_203553_074587.jpg,Previous Detection
+2026-12-19,20:35:53,Smoke,0.483,detected_images\alert_20261219_203553_074587.jpg,Previous Detection
+2026-12-19,20:35:53,Fire,0.471,detected_images\alert_20261219_203553_074587.jpg,Previous Detection
+2026-12-19,20:35:53,Fire,0.461,detected_images\alert_20261219_203553_074587.jpg,Previous Detection
+2026-12-19,20:35:53,Fire,0.415,detected_images\alert_20261219_203553_074587.jpg,Previous Detection
+2026-12-19,20:35:53,Smoke,0.353,detected_images\alert_20261219_203553_074587.jpg,Previous Detection
+2026-12-19,20:35:53,Fire,0.288,detected_images\alert_20261219_203553_074587.jpg,Previous Detection
+2026-12-19,20:35:53,Fire,0.287,detected_images\alert_20261219_203553_074587.jpg,Previous Detection
+2026-12-19,20:35:53,Fire,0.284,detected_images\alert_20261219_203553_074587.jpg,Previous Detection
+2026-12-19,20:35:53,Fire,0.275,detected_images\alert_20261219_203553_074587.jpg,Previous Detection
+2026-12-19,20:35:53,Fire,0.269,detected_images\alert_20261219_203553_074587.jpg,Previous Detection
+2026-12-19,20:35:53,Fire,0.268,detected_images\alert_20261219_203553_074587.jpg,Previous Detection
+2026-12-19,20:35:53,Smoke,0.239,detected_images\alert_20261219_203553_074587.jpg,Previous Detection
+2026-12-19,20:35:53,Smoke,0.231,detected_images\alert_20261219_203553_074587.jpg,Previous Detection
+2026-12-19,20:35:53,Fire,0.187,detected_images\alert_20261219_203553_074587.jpg,Previous Detection
+2026-12-19,20:35:53,Fire,0.179,detected_images\alert_20261219_203553_074587.jpg,Previous Detection
+2026-12-19,20:35:53,Smoke,0.159,detected_images\alert_20261219_203553_074587.jpg,Previous Detection
+2026-12-19,20:35:55,Fire,0.773,detected_images\alert_20261219_203555_753678.jpg,Previous Detection
+2026-12-19,20:35:55,Smoke,0.511,detected_images\alert_20261219_203555_753678.jpg,Previous Detection
+2026-12-19,20:35:55,Fire,0.492,detected_images\alert_20261219_203555_753678.jpg,Previous Detection
+2026-12-19,20:35:55,Smoke,0.483,detected_images\alert_20261219_203555_753678.jpg,Previous Detection
+2026-12-19,20:35:55,Fire,0.471,detected_images\alert_20261219_203555_753678.jpg,Previous Detection
+2026-12-19,20:35:55,Fire,0.461,detected_images\alert_20261219_203555_753678.jpg,Previous Detection
+2026-12-19,20:35:55,Fire,0.415,detected_images\alert_20261219_203555_753678.jpg,Previous Detection
+2026-12-19,20:35:55,Smoke,0.353,detected_images\alert_20261219_203555_753678.jpg,Previous Detection
+2026-12-19,20:35:55,Fire,0.288,detected_images\alert_20261219_203555_753678.jpg,Previous Detection
+2026-12-19,20:35:55,Fire,0.287,detected_images\alert_20261219_203555_753678.jpg,Previous Detection
+2026-12-19,20:35:55,Fire,0.284,detected_images\alert_20261219_203555_753678.jpg,Previous Detection
+2026-12-19,20:35:55,Fire,0.275,detected_images\alert_20261219_203555_753678.jpg,Previous Detection
+2026-12-19,20:35:55,Fire,0.269,detected_images\alert_20261219_203555_753678.jpg,Previous Detection
+2026-12-19,20:35:55,Fire,0.268,detected_images\alert_20261219_203555_753678.jpg,Previous Detection
+2026-12-19,20:35:55,Smoke,0.239,detected_images\alert_20261219_203555_753678.jpg,Previous Detection
+2026-12-19,20:35:55,Smoke,0.231,detected_images\alert_20261219_203555_753678.jpg,Previous Detection
+2026-12-19,20:35:55,Fire,0.187,detected_images\alert_20261219_203555_753678.jpg,Previous Detection
+2026-12-19,20:35:55,Fire,0.179,detected_images\alert_20261219_203555_753678.jpg,Previous Detection
+2026-12-19,20:35:55,Smoke,0.159,detected_images\alert_20261219_203555_753678.jpg,Previous Detection
+2026-12-21,10:03:04,Fire,0.269,detected_images\alert_20261221_100304_857813.jpg,Image
+2026-12-21,10:03:04,Fire,0.237,detected_images\alert_20261221_100304_857813.jpg,Image
+2026-12-21,10:08:33,Fire,0.421,detected_images\alert_20261221_100833_165134.jpg,Image
+2026-12-21,10:09:44,Fire,0.615,detected_images\alert_20261221_100944_127321.jpg,Image
+2026-12-21,10:09:51,Fire,0.615,detected_images\alert_20261221_100951_605462.jpg,Image
+2026-12-21,10:09:58,Fire,0.615,detected_images\alert_20261221_100958_247586.jpg,Image
+2026-12-21,10:10:05,Fire,0.615,detected_images\alert_20261221_101005_190774.jpg,Image
+2026-12-21,10:10:05,Smoke,0.353,detected_images\alert_20261221_101005_190774.jpg,Image
+2026-12-21,10:10:05,Fire,0.339,detected_images\alert_20261221_101005_190774.jpg,Image
+2026-12-21,10:14:32,Fire,0.269,detected_images\alert_20261221_101432_473316.jpg,Image
+2026-12-21,10:14:32,Fire,0.237,detected_images\alert_20261221_101432_473316.jpg,Image
+2026-12-21,10:14:51,Fire,0.541,detected_images\alert_20261221_101451_868462.jpg,Image
+2026-12-21,10:14:51,Fire,0.485,detected_images\alert_20261221_101451_868462.jpg,Image
+2026-12-21,10:17:47,Fire,0.55,detected_images\alert_20261221_101747_244508.jpg,Uploaded Video
+2026-12-21,10:17:56,Fire,0.457,detected_images\alert_20261221_101756_681144.jpg,Uploaded Video
+2026-12-21,10:17:56,Fire,0.438,detected_images\alert_20261221_101756_681144.jpg,Uploaded Video
+2026-12-21,10:19:33,Fire,0.76,detected_images\alert_20261221_101933_163700.jpg,Uploaded Video
+2026-12-21,10:19:34,Fire,0.55,detected_images\alert_20261221_101934_929150.jpg,Uploaded Video
+2026-12-21,10:20:07,Fire,0.579,detected_images\alert_20261221_102007_708863.jpg,Image
+2026-12-21,10:25:54,Fire,0.519,detected_images\alert_20261221_102554_052975.jpg,Image
+2026-12-21,10:26:25,Fire,0.519,detected_images\alert_20261221_102625_458809.jpg,Image
+2026-12-21,10:34:16,Fire,0.421,detected_images\alert_20261221_103416_259666.jpg,Image
+2026-12-21,10:34:45,Fire,0.632,detected_images\alert_20261221_103445_592962.jpg,Image
+2026-12-21,10:35:04,Fire,0.615,detected_images\alert_20261221_103504_398911.jpg,Image
+2026-12-21,10:35:15,Fire,0.615,detected_images\alert_20261221_103515_127199.jpg,Image
+2026-12-21,10:35:15,Smoke,0.353,detected_images\alert_20261221_103515_127199.jpg,Image
+2026-12-21,10:35:21,Fire,0.615,detected_images\alert_20261221_103521_130830.jpg,Image
+2026-12-21,10:35:21,Smoke,0.353,detected_images\alert_20261221_103521_130830.jpg,Image
+2026-12-21,10:35:21,Fire,0.339,detected_images\alert_20261221_103521_130830.jpg,Image
+2026-12-21,10:35:21,Fire,0.28,detected_images\alert_20261221_103521_130830.jpg,Image
+2026-12-21,10:35:21,Smoke,0.275,detected_images\alert_20261221_103521_130830.jpg,Image
+2026-12-21,10:35:44,Fire,0.615,detected_images\alert_20261221_103544_078785.jpg,Image
+2026-12-21,10:36:06,Fire,0.615,detected_images\alert_20261221_103606_049601.jpg,Image
+2026-12-21,10:36:06,Smoke,0.353,detected_images\alert_20261221_103606_049601.jpg,Image
+2026-12-21,10:40:06,Fire,0.541,detected_images\alert_20261221_104006_940850.jpg,Image
+2026-12-21,10:40:06,Fire,0.485,detected_images\alert_20261221_104006_940850.jpg,Image
+2026-12-21,10:42:08,Fire,0.421,detected_images\alert_20261221_104208_306270.jpg,Image
+2026-12-21,10:42:27,Fire,0.615,detected_images\alert_20261221_104227_732125.jpg,Image
+2026-12-21,10:42:39,Fire,0.615,detected_images\alert_20261221_104239_093512.jpg,Image
+2026-12-21,10:42:39,Smoke,0.353,detected_images\alert_20261221_104239_093512.jpg,Image
+2026-12-21,10:42:39,Fire,0.339,detected_images\alert_20261221_104239_093512.jpg,Image
+2026-12-21,10:42:54,Fire,0.615,detected_images\alert_20261221_104254_422588.jpg,Image
+2026-12-21,10:42:54,Smoke,0.353,detected_images\alert_20261221_104254_422588.jpg,Image
+2026-12-21,10:42:54,Fire,0.339,detected_images\alert_20261221_104254_422588.jpg,Image
+2026-12-21,10:42:54,Fire,0.28,detected_images\alert_20261221_104254_422588.jpg,Image
+2026-12-21,10:42:54,Smoke,0.275,detected_images\alert_20261221_104254_422588.jpg,Image
+2026-12-21,10:42:54,Fire,0.22,detected_images\alert_20261221_104254_422588.jpg,Image
+2026-12-21,10:42:54,Fire,0.217,detected_images\alert_20261221_104254_422588.jpg,Image
+2026-12-21,10:42:54,Fire,0.215,detected_images\alert_20261221_104254_422588.jpg,Image
